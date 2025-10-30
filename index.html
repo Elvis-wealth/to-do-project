@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>To do Application</title>
+  </head>
+  <body>
+    <section class="dashboard">
+      <!-- Side bar -->
+      <div class="sidebar">
+        <div class="upper-section">
+          <div class="top">
+            <div class="logo-icon">
+              <div class="logo">
+                <img src="./Images/prelude.svg" alt="App logo" />
+              </div>
+              <i class="fa-solid fa-chevron-left"></i>
+            </div>
+
+            <div class="add-search">
+              <a href="#">
+                <div class="add-task">
+                  <i class="fa-solid fa-plus"></i>
+                  <p>Add Task</p>
+                </div>
+              </a>
+              <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="Search..." />
+              </div>
+            </div>
+          </div>
+          <div class="bottom">
+            <div class="up">
+              <div class="txt">
+                <p>Main Menu</p>
+              </div>
+              <a href="#">
+                <div class="nav">
+                  <div class="icn-txt">
+                    <i class="fa-solid fa-sun"></i>
+                    <p>My day</p>
+                  </div>
+                  <div class="task">
+                    <p>4</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="nav">
+                  <div class="icn-txt">
+                    <i class="fa-solid fa-calendar"></i>
+                    <p>Calendar</p>
+                  </div>
+                  <div class="task">
+                    <p>2</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="down">
+              <div class="txt">
+                <p>Workspace</p>
+              </div>
+
+              <a href="#">
+                <div class="nav">
+                  <div class="icn-txt">
+                    <i class="fa-solid fa-border-all"></i>
+                    <p>All</p>
+                  </div>
+                  <div class="task">
+                    <p>12</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="nav">
+                  <div class="icn-txt">
+                    <i class="fa-solid fa-list-check"></i>
+                    <p>Tasks</p>
+                  </div>
+                  <div class="task">
+                    <p>12</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="nav">
+                  <div class="icn-txt">
+                    <i class="fa-solid fa-note-sticky"></i>
+                    <p>Notes</p>
+                  </div>
+                  <div class="task">
+                    <p>4</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="bottom-section">
+          <a href="#">
+            <div class="nav">
+              <div class="icn-txt">
+                <i class="fa-solid fa-plus"></i>
+                <p>New List</p>
+              </div>
+              <div class="icon">
+                <i class="fa-solid fa-list-check"></i>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Main Section -->
+      <div class="main-section">
+        <div class="header">
+          <div class="greeting">
+            <h1>Good morning, Elvis</h1>
+            <p>What do you plan to do today?</p>
+          </div>
+          <div class="date-time">
+            <h2>Fri 24th, October</h2>
+            <p>4:30am</p>
+          </div>
+        </div>
+        <div class="body">
+          <div class="body-title">
+            <div class="title">
+              <h3>Today's Tasks</h3>
+            </div>
+            <div class="body-btns">
+              <button class="focus">
+                <i class="fa-solid fa-alarm-clock"></i>
+                Focus mode
+              </button>
+              <button class="Ai">
+                <i class="fa-solid fa-star-of-life"></i>
+                AI assist
+              </button>
+            </div>
+          </div>
+          <div class="body-text">
+            <div class="activities">
+              <div class="act">
+                <div class="checkmarks">
+                  <input type="checkbox" id="design" />
+                  <label for="design">Create design system</label>
+                </div>
+                <div class="priority">
+                  <span class="status-red"><span class="dot"></span>High</span>
+                  <div class="icons">
+                    <i class="fa-solid fa-chevron-down"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="act">
+                <div class="checkmarks">
+                  <input type="checkbox" id="create" />
+                  <label for="create">Create 3 alternative hero section</label>
+                </div>
+                <div class="priority">
+                  <span class="status-yellow"
+                    ><span class="yellow-dot"></span>Medium</span
+                  >
+                  <div class="icons">
+                    <i class="fa-solid fa-chevron-down"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="act">
+                <div class="checkmarks">
+                  <input type="checkbox" id="check" />
+                  <label for="check">Upload designs on Dribble</label>
+                </div>
+                <div class="priority">
+                  <span class="status-green"
+                    ><span class="green-dot"></span>Low</span
+                  >
+                  <div class="icons">
+                    <i class="fa-solid fa-chevron-down"></i>
+                    <i class="fa-solid fa-trash"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="btns">
+              <button class="finish">Finish</button>
+              <button class="add">
+                <i class="fa-solid fa-plus"></i>Add Task
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
